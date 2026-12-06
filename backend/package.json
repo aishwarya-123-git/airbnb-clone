@@ -1,0 +1,17 @@
+{
+  "name": "airbnb-clone-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express API for the SapphireIQ Airbnb Clone project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.18.0"
+  }
+}
